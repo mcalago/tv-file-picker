@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV File Picker</string>
+    <string name="picker_root_title">内部存储</string>
+    <string name="picker_empty">此文件夹中没有可显示的文件</string>
+
+    <string name="btn_up">上级</string>
+    <string name="btn_new_folder">+ 新建文件夹</string>
+    <string name="btn_select_folder">选择此文件夹</string>
+    <string name="btn_save_here">保存到此处：%1$s</string>
+    <string name="btn_confirm_selection">确认（%1$d）</string>
+    <string name="default_file_name">new_file</string>
+
+    <string name="hint_pick_folder">打开文件夹，然后使用右侧按钮选择它。\n返回：上一级文件夹</string>
+    <string name="hint_save_folder">打开文件夹，然后使用右侧按钮保存。\n返回：上一级文件夹</string>
+    <string name="hint_multi">确定：选择/取消选择文件。\n然后按确认按钮。</string>
+    <string name="hint_single">确定：选择文件。\n返回：上一级文件夹</string>
+
+    <plurals name="item_count">
+        <item quantity="one">%1$d 项</item>
+        <item quantity="other">%1$d 项</item>
+    </plurals>
+
+    <string name="badge_folder">文件夹</string>
+    <string name="badge_file">文件</string>
+    <string name="badge_selected">已选择</string>
+    <string name="meta_open">按确定打开</string>
+    <string name="meta_not_selectable">此模式下无法选择</string>
+    <string name="meta_deselect">再按确定可移除</string>
+    <string name="meta_add">按确定添加</string>
+    <string name="meta_select">按确定选择</string>
+
+    <string name="toast_read_failed">无法读取此文件夹</string>
+    <string name="toast_folders_only">此模式下只能选择文件夹</string>
+    <string name="toast_select_at_least_one">请至少选择一个文件</string>
+    <string name="toast_name_empty">名称不能为空</string>
+    <string name="toast_folder_failed">无法创建文件夹</string>
+    <string name="toast_folder_created">已创建文件夹：%1$s</string>
+    <string name="toast_file_failed">无法创建文件</string>
+    <string name="toast_error">错误：%1$s</string>
+    <string name="toast_save_failed">无法保存：%1$s</string>
+
+    <string name="dialog_folder_name">文件夹名称</string>
+    <string name="dialog_new_folder">新建文件夹</string>
+    <string name="dialog_create">创建</string>
+    <string name="dialog_cancel">取消</string>
+
+    <string name="setup_intro">让 PPSSPP 和 RetroArch 等应用使用此电视上的文件。只需两个简单步骤：</string>
+    <string name="setup_step1_title">允许访问文件</string>
+    <string name="setup_step1_desc">需要此权限，应用才能读取你的游戏并保存进度。</string>
+    <string name="setup_step1_button">允许访问</string>
+    <string name="setup_find_in_list">在列表中找到“TV File Picker”并打开开关，然后按返回键。</string>
+    <string name="setup_step2_title">被询问时选择此应用</string>
+    <string name="setup_step2_desc">当 Android 询问使用哪个应用时，选择“TV File Picker”并按“始终”。Android 可能针对每种请求再询问一次，因此每次都选择“始终”。</string>
+    <string name="setup_step2_button">立即试用</string>
+    <string name="setup_done_title">全部设置完成！</string>
+    <string name="setup_done_desc">打开你的游戏应用并选择文件夹。需要时此应用会自动打开。</string>
+    <string name="setup_access_unavailable_title">无法在此处授予访问权限</string>
+    <string name="setup_access_unavailable_msg">此电视没有文件访问设置的界面。可以从电脑上开启一次。步骤见项目页面：github.com/mcalago/tv-file-picker</string>
+
+    <string name="dialog_ok">确定</string>
+    <string name="dialog_no_access_title">请先允许访问</string>
+    <string name="dialog_no_access_msg">TV File Picker 需要权限才能查看你的文件。请打开设置界面以允许访问。</string>
+    <string name="dialog_open_setup">打开设置</string>
+    <string name="dialog_no_result_title">请选择“始终”</string>
+    <string name="dialog_no_result_msg">请求文件的应用无法收到你的选择，因为使用了“仅此一次”。请返回，在被询问时选择“TV File Picker”，然后按“始终”。</string>
+
+    <string name="about_button">关于</string>
+    <string name="about_version">版本 %1$s</string>
+    <string name="about_description">一款免费、开源的 Android 和 Google TV 文件选择器，专为遥控器设计。它让 PPSSPP 和 RetroArch 等应用能够选择文件夹并持续读写。</string>
+    <string name="about_privacy_title">你的隐私</string>
+    <string name="about_privacy_body">此应用无网络访问、无广告、无追踪，不收集任何数据。它只访问你选择的文件夹。</string>
+    <string name="about_license_title">许可证</string>
+    <string name="about_license_body">MIT 许可证。你可以自由使用、复制、修改和分享。它不使用任何第三方库。</string>
+    <string name="about_links_title">链接</string>
+    <string name="about_website">网站：mesutcanalagoz.com.tr</string>
+    <string name="about_source">源代码：github.com/mcalago/tv-file-picker</string>
+    <string name="about_disclaimer">与 Google、PPSSPP、RetroArch 或此处提到的任何其他应用无关。所有名称归其所有者所有。此应用不包含游戏或其他受版权保护的内容。</string>
+</resources>
